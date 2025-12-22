@@ -1,6 +1,6 @@
-# {{PROJECT_NAME}}
+# eser-cli
 
-{{PROJECT_DESCRIPTION}}
+Codebase for `npx eser` command
 
 ## Contributing
 
